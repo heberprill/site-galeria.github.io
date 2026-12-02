@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-10-25",
+  "updated_at": "2026-12-02",
   "albums": [
+    {
+      "titulo": "Sessão ordinária - 02/12/26",
+      "tipo": "foto",
+      "descricao": "Registro fotográfico da Sessão ordinária - 02/12/26",
+      "link": "https://galeria.boavista.rr.leg.br/share/UnvFIaqMiS6lU62ZGlPtM7e-HUcApDj9HgfWMxvrQYdrmatBeK3eLRufeu8JynfEP4A",
+      "miniatura": "https://galeria.boavista.rr.leg.br/api/assets/465122c5-5cb0-47fc-9acf-6fbc7a180411/thumbnail?key=UnvFIaqMiS6lU62ZGlPtM7e-HUcApDj9HgfWMxvrQYdrmatBeK3eLRufeu8JynfEP4A&size=preview&c=pwgKFYD3PHardIiFaXiWeU%2FmlY9N&edited=true",
+      "data": "2026-12-02",
+      "tags": ["sessão ordinária", "plenário", "2026", "dezembro"]
+    },
     {
       "titulo": "6ª Cantata de Natal da Câmara Municipal de Boa Vista - 27/11/26",
       "tipo": "foto",
