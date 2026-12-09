@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-09",
   "albums": [
+    {
+      "titulo": "Prestação de Contas da Sec. de Educação - 09/12/26",
+      "tipo": "foto",
+      "descricao": "Registro fotográfico da Prestação de Contas da Sec. de Educação - 09/12/26",
+      "link": "https://galeria.boavista.rr.leg.br/share/ss0bI2aFbXt5_1eoku45pM5zQUpUvQrrNe7j1pAgITU0zXvHmEsbh-EUmRSbLxddPbw",
+      "miniatura": "https://galeria.boavista.rr.leg.br/api/assets/cb1849d0-5afa-4d0d-8b13-b1ccc2387b11/thumbnail?key=ss0bI2aFbXt5_1eoku45pM5zQUpUvQrrNe7j1pAgITU0zXvHmEsbh-EUmRSbLxddPbw&size=preview&c=aggKDYBEorxvdopqhxh5ev6Z2vtn&edited=true",
+      "data": "2026-12-09",
+      "tags": ["prestação de contas", "plenário", "2026", "dezembro"]
+    },
+    {
+      "titulo": "Sessão ordinária - 09/12/26",
+      "tipo": "foto",
+      "descricao": "Registro fotográfico da Sessão ordinária - 09/12/26",
+      "link": "https://galeria.boavista.rr.leg.br/share/Kc_-QVn0uZ6Da0QVKiDiSJW8nNhvbgxG9TNaYWFM_D1nU-eRXDXdYMvf0JtUlROw8tk",
+      "miniatura": "https://galeria.boavista.rr.leg.br/api/assets/03f83d0f-7edd-4d1c-8748-e0db6f977908/thumbnail?key=Kc_-QVn0uZ6Da0QVKiDiSJW8nNhvbgxG9TNaYWFM_D1nU-eRXDXdYMvf0JtUlROw8tk&size=preview&c=mgcGLYBGV3hvV2aDhwh3edmQcp85&edited=true",
+      "data": "2026-12-09",
+      "tags": ["sessão ordinária", "plenário", "2026", "dezembro"]
+    },
     {
       "titulo": "Sessão ordinária - 02/12/26",
       "tipo": "foto",
