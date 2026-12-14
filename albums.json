@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "albums": [
+    {
+      "titulo": "Sessão Solene - 10/12/26",
+      "tipo": "foto",
+      "descricao": "Registro fotográfico da Sessão Solene - 10/12/26",
+      "link": "https://galeria.boavista.rr.leg.br/share/iL4EHMo4hgNOJKKEqjip8d_5Ch2e2tZRXXNF-XUj21thb-3IMpCrZ_ikNqCZtK6oxrQ",
+      "miniatura": "https://galeria.boavista.rr.leg.br/api/assets/159515c0-af4a-44cd-a699-ad68a81fe4eb/thumbnail?key=iL4EHMo4hgNOJKKEqjip8d_5Ch2e2tZRXXNF-XUj21thb-3IMpCrZ_ikNqCZtK6oxrQ&size=preview&c=YAgKDYLnqJSPe4idhhiGhpduX7cJ&edited=true",
+      "data": "2026-12-10",
+      "tags": ["sessão solene", "plenário", "2026", "dezembro"]
+    },
     {
       "titulo": "Prestação de Contas da Sec. de Educação - 09/12/26",
       "tipo": "foto",
