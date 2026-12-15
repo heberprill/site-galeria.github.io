@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-15",
   "albums": [
+    {
+      "titulo": "Sessão ordinária - 15/12/26",
+      "tipo": "foto",
+      "descricao": "Registro fotográfico da Sessão ordinária - 15/12/26",
+      "link": "https://galeria.boavista.rr.leg.br/share/Fh1GBP0OHiKsNUWGnfzOPgqlsMRqd6EvNCJSYJMDMmVgvKpCwPvUTWkFGQoPLzIx-RQ",
+      "miniatura": "https://galeria.boavista.rr.leg.br/api/assets/5f282ee2-e7e6-47ad-a054-c85aecfb2ef3/thumbnail?key=Fh1GBP0OHiKsNUWGnfzOPgqlsMRqd6EvNCJSYJMDMmVgvKpCwPvUTWkFGQoPLzIx-RQ&size=preview&c=IwgSFYJ5d3ePZomKh3eHeGVfSfYn&edited=true",
+      "data": "2026-12-15",
+      "tags": ["sessão ordinária", "plenário", "2026", "dezembro"]
+    },
     {
       "titulo": "Sessão Solene - 10/12/26",
       "tipo": "foto",
