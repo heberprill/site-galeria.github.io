@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "albums": [
+    {
+      "titulo": "Sessão ordinária - 16/12/26",
+      "tipo": "foto",
+      "descricao": "Registro fotográfico da Sessão ordinária - Eleição da Mesa Diretora 2027-2028 - 15/12/26",
+      "link": "https://galeria.boavista.rr.leg.br/share/p8_qSepkXgFmg5VwcXaIvROQiXE1bKnVsiX2mHehiE1rNn9fjxT7rh9M_XrdAxsxT_s",
+      "miniatura": "https://galeria.boavista.rr.leg.br/api/assets/91086d19-c6f5-4b8b-a53d-61b97430dbae/thumbnail?key=p8_qSepkXgFmg5VwcXaIvROQiXE1bKnVsiX2mHehiE1rNn9fjxT7rh9M_XrdAxsxT_s&size=preview&c=XwgODYKHlplvh4iJiFhod%2Fiuq6oI&edited=true",
+      "data": "2026-12-16",
+      "tags": ["sessão ordinária", "plenário", "2026", "dezembro"]
+    },
     {
       "titulo": "Sessão ordinária - 15/12/26",
       "tipo": "foto",
