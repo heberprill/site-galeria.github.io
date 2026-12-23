@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-23",
   "albums": [
+    {
+      "titulo": "Posse dos Novos Procuradores - 23/12/26",
+      "tipo": "foto",
+      "descricao": "Registro fotográfico da Posse dos novos Procuradores - 23/12/26",
+      "link": "https://galeria.boavista.rr.leg.br/share/juxGwnhxQrNycW35he6MSb7G4ATc58QyeHaAPHRSJM2L12U5SNodHMaJb-XjS4ta_mI",
+      "miniatura": "https://galeria.boavista.rr.leg.br/api/assets/0cde9d47-d91f-453a-a5dc-e967de290970/thumbnail?key=juxGwnhxQrNycW35he6MSb7G4ATc58QyeHaAPHRSJM2L12U5SNodHMaJb-XjS4ta_mI&size=preview&c=3hgKDYKXh1mfhXiKeFZ3d7iVjwxp&edited=true",
+      "data": "2026-12-23",
+      "tags": ["posse", "concurso", "2026", "dezembro"]
+    },
     {
       "titulo": "Sessão ordinária - 16/12/26",
       "tipo": "foto",
